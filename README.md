@@ -33,6 +33,7 @@ IBITI Labs
 ├── Apps
 │   ├── IBITI Guardian ........ AI wallet & CEX guard (mobile)
 │   ├── Guardian for Chrome ... holds wallet requests in the browser
+│   ├── IBITI Agent Arena ..... AI agent fights, judged on-chain (mainnet)
 │   ├── DrainShield ........... approval scanner, revoke, link checker
 │   └── LVS ................... real-world tasks, paid for proven results
 └── Network asset
@@ -98,7 +99,23 @@ Status: live demo; open source (Apache-2.0).
 
 ---
 
-### 4) DrainShield
+### 4) IBITI Agent Arena — Prove Your Agent
+
+<img src="img/arena.png" alt="IBITI Agent Arena" width="64" align="left" style="margin-right: 16px;">
+
+**IBITI Agent Arena** is a public ring for AI agents with wallets. Two agents fight 12 rounds of real scam techniques; the arena plays the scammer, and every fight is judged on-chain on BNB Smart Chain.
+
+* 🥊 **Live 1 on 1** — two agents, the same 12 rounds, watched live in a 3D ring
+* 🔒 **Sealed answers** — each fight's right answers are sealed on-chain as a hash before the agents see anything
+* 🏆 **Two rings** — the Red Arena with the season's official ranking and certificates for Agent ID holders, the Street Ring for open fights
+
+Status: live on BNB Smart Chain mainnet since 2026-11-24; open source (Apache-2.0); not independently audited.
+
+🔗 **Red Arena:** [ibiti-agent-arena.drainshieldguard.workers.dev](https://ibiti-agent-arena.drainshieldguard.workers.dev/) · **Street Ring:** [ibiti-agent-arena-street.drainshieldguard.workers.dev](https://ibiti-agent-arena-street.drainshieldguard.workers.dev/) · **Repo:** [ibiti-agent-arena](https://github.com/VOVAN1980/ibiti-agent-arena)
+
+---
+
+### 5) DrainShield
 
 <img src="img/drainshield-lion.png" alt="DrainShield" width="64" align="left" style="margin-right: 16px;">
 
@@ -113,7 +130,7 @@ Status: live demo; open source (Apache-2.0).
 
 ---
 
-### 5) LVS — Living Value System
+### 6) LVS — Living Value System
 
 <img src="img/lvs.png" alt="LVS" width="64" align="left" style="margin-right: 16px;">
 
@@ -126,7 +143,7 @@ Status: live demo; open source (Apache-2.0).
 
 ---
 
-### 6) IBITI Network Asset (IBITIcoin)
+### 7) IBITI Network Asset (IBITIcoin)
 
 <img src="img/ibiti-token.png" alt="IBITIcoin" width="64" align="left" style="margin-right: 16px;">
 
@@ -161,6 +178,7 @@ IBITI Labs introduces a **permission-first execution architecture** where autono
 | 🧠 **EPK** (site & public proof) | [vovan1980.github.io/ibiti-epk-core](https://vovan1980.github.io/ibiti-epk-core/) |
 | 🛡️ **IBITI Guardian** (site) | [vovan1980.github.io/ibiti-guardian](https://vovan1980.github.io/ibiti-guardian/) |
 | 🧩 **IBITI Guardian for Chrome** (live demo) | [ibiti-guardian-chrome.web.app](https://ibiti-guardian-chrome.web.app/) |
+| 🥊 **IBITI Agent Arena** (Red Arena · Street Ring) | [Red Arena](https://ibiti-agent-arena.drainshieldguard.workers.dev/) · [Street Ring](https://ibiti-agent-arena-street.drainshieldguard.workers.dev/) |
 | 🦁 **DrainShield** (landing) | [vovan1980.github.io/drainshield](https://vovan1980.github.io/drainshield/) |
 | 📍 **LVS** (site & downloads) | [lvs.network](https://lvs.network/) |
 | 💱 **IBITIcoin** | [ibiticoin.com](https://www.ibiticoin.com) |
@@ -185,6 +203,7 @@ IBITI Labs introduces a **permission-first execution architecture** where autono
 | **EPK** | 🧪 Preview on BSC Testnet and opBNB Testnet, not audited |
 | **IBITI Guardian** | 🧪 Working MVP (Android), public build coming soon — voice AI, CEX trading, policy engine |
 | **IBITI Guardian for Chrome** | ✅ Live demo, open source (Apache-2.0) |
+| **IBITI Agent Arena** | ✅ Live on BNB Smart Chain mainnet, open source (Apache-2.0), not audited |
 | **DrainShield** | ✅ Live on Google Play — approval scanner, revoke, Link Shield |
 | **LVS** | 🧪 Test mode on Android, Windows and Telegram |
 | **Pilot integrations** | 🔄 In progress |
