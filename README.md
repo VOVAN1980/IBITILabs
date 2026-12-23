@@ -57,7 +57,7 @@ limits, isolated agent sessions, emergency controls and owner-controlled upgrade
 * **Guarded swaps** — DexGuard checks each guarded trade against the Chainlink fair price
 * **Emergency stop and guardian veto**; upgrades only by the vault owner
 
-Status: **preview on BSC Testnet and opBNB Testnet, not audited, not on mainnet.**
+Status: **release 2.4.1 on BSC Testnet and opBNB Testnet, not audited, not on mainnet.**
 
 🔗 **Website:** [vovan1980.github.io/ibiti-epk-core](https://vovan1980.github.io/ibiti-epk-core/) · **Repo:** [ibiti-epk-core](https://github.com/VOVAN1980/ibiti-epk-core) · **SDK:** [`sdk/` in the repo](https://github.com/VOVAN1980/ibiti-epk-core/tree/master/sdk) · **DoraHacks:** [BUIDL #39567](https://dorahacks.io/buidl/39567/)
 
@@ -200,7 +200,7 @@ IBITI Labs introduces a **permission-first execution architecture** where autono
 | Module | Status |
 |--------|--------|
 | **IBITIcoin** | ✅ Live on BNB Chain |
-| **EPK** | 🧪 Preview on BSC Testnet and opBNB Testnet, not audited |
+| **EPK** | 🧪 Release 2.4.1 on BSC Testnet and opBNB Testnet, not audited |
 | **IBITI Guardian** | 🧪 Working MVP (Android), public build coming soon — voice AI, CEX trading, policy engine |
 | **IBITI Guardian for Chrome** | ✅ Live demo, open source (Apache-2.0) |
 | **IBITI Agent Arena** | ✅ Live on BNB Smart Chain mainnet, open source (Apache-2.0), not audited |
