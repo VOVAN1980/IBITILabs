@@ -137,7 +137,7 @@ Status: live on BNB Smart Chain mainnet since 2026-11-24; open source (Apache-2.
 **LVS** connects people who need something done nearby with people ready to do it. Results are captured by the LVS camera with time and GPS attached, and disputes are settled by a built-in judge.
 
 * Paid in VU (1 VU = 1 USDT/USDC); BON bonus points to try it without money
-* Android, Windows and Telegram; test mode, the source is private
+* Android, Windows and Telegram; the source is private
 
 🔗 **Website:** [lvs.network](https://lvs.network/) · **Downloads:** [lvs-core releases](https://github.com/VOVAN1980/lvs-core/releases)
 
@@ -205,7 +205,7 @@ IBITI Labs introduces a **permission-first execution architecture** where autono
 | **IBITI Guardian for Chrome** | ✅ Live demo, open source (Apache-2.0) |
 | **IBITI Agent Arena** | ✅ Live on BNB Smart Chain mainnet, open source (Apache-2.0), not audited |
 | **DrainShield** | ✅ Live on Google Play — approval scanner, revoke, Link Shield |
-| **LVS** | 🧪 Test mode on Android, Windows and Telegram |
+| **LVS** | 🟢 Live on Android, Windows and Telegram |
 | **Pilot integrations** | 🔄 In progress |
 
 ---
